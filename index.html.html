@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the.giftedit.pk</title>
+    <link rel="stylesheet" href="random.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">the.giftedit.pk <span>♡</span></div>
+
+    <nav class="navbar">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+</header>
+
+<main id="mainPage">
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-small">THOUGHTFULLY CURATED</p>
+            <h1>Gifts made<br>to feel special.</h1>
+            <p class="hero-text">
+                Beautiful little gifts, carefully put together for
+                birthdays, celebrations and the people you love.
+            </p>
+
+            <a href="#collections" class="hero-button">
+                Explore Collections
+            </a>
+        </div>
+    </section>
+
+
+    <section id="collections" class="collections-section">
+
+        <div class="section-heading">
+            <p>OUR COLLECTIONS</p>
+            <h2>Find something special</h2>
+            <span></span>
+        </div>
+
+
+        <div class="collections-grid">
+
+            <!-- Gift Boxes -->
+            <div class="collection-card">
+                <div class="collection-image">
+                    <img class="preview-image"
+                         data-image="my box"
+                         alt="Gift Boxes">
+                </div>
+
+                <div class="collection-content">
+                    <p>PRETTY LITTLE DETAILS</p>
+                    <h3>Gift Boxes</h3>
+                    <button class="view-button" data-category="boxes">
+                        Click to View
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Gift Baskets -->
+            <div class="collection-card">
+                <div class="collection-image">
+                    <img class="preview-image"
+                         data-image="snacks basket"
+                         alt="Gift Baskets">
+                </div>
+
+                <div class="collection-content">
+                    <p>SWEET LITTLE SURPRISES</p>
+                    <h3>Gift Baskets</h3>
+                    <button class="view-button" data-category="baskets">
+                        Click to View
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Gift Bouquets -->
+            <div class="collection-card">
+                <div class="collection-image">
+                    <img class="preview-image"
+                         data-image="purple"
+                         alt="Gift Bouquets">
+                </div>
+
+                <div class="collection-content">
+                    <p>FLOWERS &amp; FEELINGS</p>
+                    <h3>Gift Bouquets</h3>
+                    <button class="view-button" data-category="bouquets">
+                        Click to View
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Jewelry -->
+            <div class="collection-card">
+                <div class="collection-image">
+                    <img class="preview-image"
+                         data-image="pink set"
+                         alt="Jewelry">
+                </div>
+
+                <div class="collection-content">
+                    <p>PRETTY LITTLE PIECES</p>
+                    <h3>Jewelry</h3>
+                    <button class="view-button" data-category="jewelry">
+                        Click to View
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Glassware -->
+            <div class="collection-card">
+                <div class="collection-image">
+                    <img class="preview-image"
+                         data-image="white glass"
+                         alt="Glassware">
+                </div>
+
+                <div class="collection-content">
+                    <p>EVERYDAY LITTLE LUXURIES</p>
+                    <h3>Glassware</h3>
+                    <button class="view-button" data-category="glassware">
+                        Click to View
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Gift Packs -->
+            <div class="collection-card">
+                <div class="collection-image">
+                    <img class="preview-image"
+                         data-image="bandle"
+                         alt="Gift Packs">
+                </div>
+
+                <div class="collection-content">
+                    <p>READY TO GIFT</p>
+                    <h3>Gift Packs</h3>
+                    <button class="view-button" data-category="packs">
+                        Click to View
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="about" class="about-section">
+
+        <div class="about-content">
+            <p>ABOUT THE GIFT EDIT</p>
+
+            <h2>
+                Little gifts,
+                <br>
+                big feelings.
+            </h2>
+
+            <p class="about-text">
+                At the.giftedit.pk, we create thoughtful and
+                customizable gifts for every special moment.
+                Choose something from our collections or create
+                your own combination according to your budget.
+            </p>
+        </div>
+
+    </section>
+
+
+    <section id="contact" class="contact-section">
+
+        <div class="contact-box">
+            <p>LET'S CREATE SOMETHING SPECIAL</p>
+
+            <h2>Have something<br>in mind?</h2>
+
+            <p>
+                Tell us your budget and what you have in mind.
+                We will help you create a beautiful customized gift.
+            </p>
+
+            <a href="https://www.instagram.com/the.giftedit.pk/"
+               target="_blank"
+               class="contact-button">
+                DM us on Instagram ♡
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- Collection Page -->
+<section id="collectionPage" class="collection-page">
+
+    <div class="collection-header">
+
+        <p id="collectionSmallTitle"></p>
+
+        <h1 id="collectionTitle"></h1>
+
+        <p id="collectionDescription"></p>
+
+    </div>
+
+
+    <div id="gallery" class="gallery"></div>
+
+
+    <div class="collection-bottom">
+
+        <a href="https://www.instagram.com/the.giftedit.pk/"
+           target="_blank"
+           class="dm-button">
+            DM us on Instagram ♡
+        </a>
+
+        <button id="backButton" class="back-button">
+            ← Back to Collections
+        </button>
+
+    </div>
+
+</section>
+
+
+<footer>
+    <p>© 2026 the.giftedit.pk</p>
+    <p>Made with love ♡</p>
+</footer>
+
+
+<script src="random.js"></script>
+
+</body>
+</html>
